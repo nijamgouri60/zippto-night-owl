@@ -1,0 +1,6 @@
+# AI Judgment Log (M7)
+
+## Day 1 — 2026-12-21
+- **Where AI helped:** Designed the single-source-of-truth DuckDB SQL + Python pipeline and profiling scripts to inspect cross-format duplicates, `-R` refund linkage, timestamp boundaries, and zero-order store-nights.
+- **How I verified:** Cross-checked all 13 raw city spellings against `stores.csv`, `customers.csv`, and `riders.csv` (0 mismatches); verified `store_night_cost` sums identically between the calendar table (896 x Rs 2,300 = Rs 20,60,800) and order-level allocations; added hard `assert` checks for nulls, orphan refunds, and negative GMV in delivered orders.
+- **AI mistake caught early:** The initial profiler assumed refunds would share the exact `order_id` with delivered orders and reported 0 matches — inspection uncovered the `-R` suffix (`O0306630-R` -> `O0306630`) and a fixed 6-hour refund timestamp lag that would have misclassified 4,303 refunds across night/day boundaries and 33 across the launch date if not joined back to the original order.
