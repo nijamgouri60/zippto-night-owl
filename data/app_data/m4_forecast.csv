@@ -1,0 +1,5 @@
+scenario,weeks_9_12_orders,fixed_store_cost_4w,projected_cm_4w
+Status quo 50/50 (linear trend W1-8),13433.0,1030400.0,-376087.0
+Status quo 50/50 (W5-8 flat run rate),14280.0,1030400.0,-334827.0
+All 4 cities @ Rs25 (4w run rate),13654.0,1030400.0,-184014.0
+Bengaluru + Mumbai @ Rs25 only (pause GUR/HYD),8886.0,515200.0,34672.0

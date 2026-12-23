@@ -1,0 +1,5 @@
+city,lift_pct,actual_orders_sn,actual_cm_8w,be_orders_sn_rs25,be_orders_sn_free,revert_rs25_orders_sn,revert_rs25_cm_8w,revert_rs25_cm_per_ord,free_100_cm_8w,night15_rev_impact_22pct,night15_disc_face_value
+Bengaluru,10.74,44.96,-17816.0,37.2,59.94,42.64,75430.0,7.9,-109314.0,23798.0,108175.0
+Mumbai,18.12,40.06,-84422.0,37.14,63.07,36.7,-6086.0,-0.74,-161126.0,21261.0,96642.0
+Hyderabad,10.47,22.59,-263896.0,36.35,61.65,21.47,-210871.0,-43.85,-316978.0,12332.0,56052.0
+Gurugram,21.88,23.39,-265380.0,37.66,63.03,21.1,-226502.0,-47.92,-304977.0,12586.0,57209.0

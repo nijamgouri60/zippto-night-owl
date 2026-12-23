@@ -1,0 +1,5 @@
+metric,free_delivery,control,diff,pct_lift,ci_95_diff,ci_95_lift_pct,p_value
+Night orders / assigned user (primary),0.7467,0.6501,0.0966,14.85,"[0.0680, 0.1251] (boot)","[10.20%, 19.78%]",1.66e-10 (Welch) / 1.60e-02 (MWU)
+Night user conversion (orders >= 1),21.53,21.18,0.35,1.67,z=0.88,N/A,3.77e-01 (z-test)
+Night orders / night-active customer,3.4685,3.0703,0.3982,12.97,"[0.3291, 0.4674]",N/A,2.17e-29 (Welch)
+Night var CM / assigned user (Rs),27.82,40.3,-12.48,-30.96,"[-14.16, -10.80]",N/A,5.50e-48 (Welch)

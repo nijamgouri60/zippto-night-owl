@@ -1,0 +1,8 @@
+step,action,description,rows_remaining,rows_affected
+1,baseline,Raw rows (orders.csv),340249,0
+2,converted in place (not dropped),"UTC timestamps converted to IST (Q11, flagged not dropped)",340249,102224
+3,standardized in place (not dropped),City variants mapped to 4 canonical names (flagged not dropped),340249,102359
+4,removed,After deduplicating on order_id (Q10 removed),336547,3702
+5,removed,After removing test orders (is_test = TRUE),335647,900
+6,separated to refunds_clean,After separating REFUNDED rows into refunds_clean,325642,10005
+7,excluded (cancelled_clean),Final cleaned DELIVERED orders (excl. CANCELLED) (Q1),316981,8661

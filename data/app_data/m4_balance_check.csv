@@ -1,0 +1,6 @@
+metric,free_delivery_mean,control_mean,diff,p_value
+Signup day offset (days),201.3828,198.4312,2.9516,0.0088
+Pre-launch day orders / user,3.4076,3.4141,-0.0065,0.8257
+Pre-launch AOV (Rs),575.7114,577.8675,-2.156,0.1381
+Pre-launch on-time rate,0.663,0.6673,-0.0043,0.0815
+Pre-launch avg discount (Rs),11.8082,11.8726,-0.0644,0.6373
